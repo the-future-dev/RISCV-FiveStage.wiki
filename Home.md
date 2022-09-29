@@ -1,4 +1,6 @@
-# The goal is to develop a RISCV-FiveStage processor in Chisel.
+# My first processor:
+
+## This project covers using Chisel to design a simple 32bit RISCV processor using RISCV32I integer instruction set. 
 
 ### Following the "quatitative approach" described in the book "Computer Architecture" by Hennessy and Patterson
 
