@@ -1,11 +1,11 @@
-The goal is to develop a RISCV-FiveStage processor in Chisel.
+# The goal is to develop a RISCV-FiveStage processor in Chisel.
 
-Following the "quatitative approach" described in the book "Computer Architecture" by Hennessy and Patterson:
+## Following the "quatitative approach" described in the book "Computer Architecture" by Hennessy and Patterson:
 
-first: Basic Datapath
+1. first: Basic Datapath
 
-second: Pipelining the CPU
+2. second: Pipelining the CPU
 
-third: Improve performance
+3. third: Improve performance
 
 
