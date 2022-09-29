@@ -2,10 +2,11 @@
 
 ### Following the "quatitative approach" described in the book "Computer Architecture" by Hennessy and Patterson
 
-1. first: Basic Datapath
+STEPS:
+1. Basic Datapath
 
-2. second: Pipelining the CPU
+2. Pipelining the CPU
 
-3. third: Improve performance
+3. Improve performance
 
 
